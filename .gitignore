@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environments
+env/
+venv/
+.catalog_env/
+.cataloger_env/
+
+# Output folders
+*_catalog_out/
+thumbnails/
