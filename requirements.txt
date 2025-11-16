@@ -3,3 +3,11 @@ pandas
 matplotlib
 numpy
 numpy-stl
+openpyxl
+
+pillow
+pandas
+matplotlib
+numpy
+numpy-stl
+openpyxl

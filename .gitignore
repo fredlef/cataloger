@@ -11,9 +11,17 @@ __pycache__/
 # Virtual environments
 env/
 venv/
+.venv/
+catalog_env/
 .catalog_env/
+cataloger_env/
 .cataloger_env/
 
 # Output folders
 *_catalog_out/
 thumbnails/
+
+#key folders
+haveagreatday
+haveagreatday.pub
+
